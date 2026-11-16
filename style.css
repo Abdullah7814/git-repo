@@ -1,0 +1,17 @@
+.baga ul li a{
+text-decoration: none;
+
+}
+
+.baga ul li{
+
+list-style: none;
+display: inline;
+margin-right: 30px;
+
+}
+
+.baga{
+
+    background-color: rgb(168, 132, 132);
+}
